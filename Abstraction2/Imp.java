@@ -28,5 +28,7 @@ public class Imp{
         c.eat();
         c.play();
         c.Is();
+        Cat cat = (Cat) c;
+        cat.Is(); // downcasted objects still can use parent classes methdos
     }
 }
