@@ -19,7 +19,7 @@ class RubberDucky implements flyable, swimmable{
         System.out.println("Rubber ducky is floating");
     }
 }
-public class MultIn {
+public class MultIn {//implementing multiple interfaces
     public static void main(String[] args) {
         RubberDucky duck = new RubberDucky();
         duck.fly();
