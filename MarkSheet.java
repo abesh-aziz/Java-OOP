@@ -1,6 +1,4 @@
-package Week10LabPerformance;
-
-public public class MarkSheet {
+public class MarkSheet {
     public static void main(String[] args) {
         String[] n = {"Shanto", "Pial", "Abesh", "Sabbir", "Tamal"};
         int[] m1 = {9, 8, 10, 4, 7};
@@ -60,6 +58,4 @@ public public class MarkSheet {
         System.out.println("Top scorer: " + hn + " (" + h + ")");
         System.out.println("------------------------------");
     }
-} {
-    
 }
