@@ -3,7 +3,7 @@ package ExceptionHandling;
 public class AgeCheck {
     static void agecheck(int age){
         if(age<18){
-            throw new IllegalArgumentException("Under 18: "+age);
+            throw new IllegalArgumentException("Under 18: "+age);//unchecked exception
         }
         System.out.println("Access granted");
     }
