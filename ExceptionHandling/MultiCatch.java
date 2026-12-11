@@ -14,6 +14,7 @@ public class MultiCatch {
         System.out.println("Not a number");//written message
         System.out.println(e.toString());//exception+ java's message
         System.out.println(e.getMessage());//java's message
+        System.out.println(e);//same as toString()
     }
     catch(ArithmeticException e){
         System.out.println("Divided by 0");
