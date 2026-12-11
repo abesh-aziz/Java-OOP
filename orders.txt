@@ -1,0 +1,4 @@
+Khichuri,2,60.0
+Singara,5,10.0
+Tea,3,15.0
+Chicken Roll,1,50.0
