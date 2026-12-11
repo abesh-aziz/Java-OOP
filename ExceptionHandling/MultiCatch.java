@@ -15,6 +15,8 @@ public class MultiCatch {
         System.out.println(e.toString());//exception+ java's message
         System.out.println(e.getMessage());//java's message
         System.out.println(e);//same as toString()
+        e.printStackTrace();
+        System.out.println(e.getClass().getSimpleName());//only exception name
     }
     catch(ArithmeticException e){
         System.out.println("Divided by 0");
