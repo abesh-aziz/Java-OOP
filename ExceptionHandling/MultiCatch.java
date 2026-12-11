@@ -11,7 +11,9 @@ public class MultiCatch {
         System.out.println("Stored: "+arr[n]);
     }
     catch(NumberFormatException e){
-        System.out.println("Not a number");
+        System.out.println("Not a number");//written message
+        System.out.println(e.toString());//exception+ java's message
+        System.out.println(e.getMessage());//java's message
     }
     catch(ArithmeticException e){
         System.out.println("Divided by 0");
@@ -22,6 +24,7 @@ public class MultiCatch {
     catch(Exception e){
         System.out.println("Other "+e);//must be last if specific possible exceptions are mentioned before
     }
+    
     
 }
 }
