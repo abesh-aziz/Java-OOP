@@ -3,7 +3,7 @@ import java.util.ArrayList;
 
 public class Basic {
     public static void main(String[] args) {
-        ArrayList<Integer> list = new ArrayList();
+        ArrayList<Integer> list = new ArrayList<>();
 
         list.add(12);
         list.add(21);
@@ -22,7 +22,7 @@ public class Basic {
 
         list.add(2, 18); //index, data. right shifts
         System.out.println(list);
-        
+
         System.out.println(list.get(0)); //index
         }
 }
