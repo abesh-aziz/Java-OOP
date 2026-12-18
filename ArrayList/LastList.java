@@ -19,5 +19,8 @@ public class LastList {
 
         int count = Collections.frequency(listing, 2);//frequency counting
         System.out.println("Frequency: "+count);
+
+        Collections.shuffle(listing); //shuffling the list
+        System.out.println("Shuffled: "+listing);
     }
 }
