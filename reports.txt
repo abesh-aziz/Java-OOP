@@ -1,0 +1,3 @@
+ID Name CGPA
+101   Rahim    3.98
+102   Karim    3.89
